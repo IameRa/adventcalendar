@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#142a23">
+  <meta name="description" content="24 kleine Überraschungen nur für dich.">
+  <title>24 kleine Dinge für dich ♥</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="snow" aria-hidden="true"></div>
+
+  <header class="hero">
+    <p class="eyebrow">Für meinen Lieblingsmenschen</p>
+    <h1>24 kleine Dinge <em>für dich</em></h1>
+    <p class="intro">Ein Dezember voller Erinnerungen, Musik und Zeit zu zweit.</p>
+    <div class="hero-rule"><span>♥</span></div>
+    <p class="date-label" id="date-label">Dein Dezember-Kalender</p>
+  </header>
+
+  <main>
+    <section class="calendar-section" aria-label="Adventskalender">
+      <div class="calendar-topline">
+        <span>DEZEMBER</span>
+        <span id="progress-label">0 von 24 geöffnet</span>
+      </div>
+
+      <div class="calendar" id="calendar"></div>
+
+      <p class="calendar-hint" id="calendar-hint">
+        Jeden Tag wartet ein neues Türchen auf dich. ✨
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mit Liebe ausgesucht und für dich gemacht <span>♥</span></p>
+  </footer>
+
+  <!-- Überraschungsfenster -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+
+      <button class="close-button" id="close-button" aria-label="Fenster schließen">×</button>
+
+      <div class="modal-flourish" aria-hidden="true">✦　♥　✦</div>
+
+      <p class="modal-kicker" id="modal-kicker">DEIN TÜRCHEN</p>
+      <h2 id="modal-title">Eine Überraschung für dich</h2>
+
+      <div class="modal-content" id="modal-content"></div>
+
+      <button class="primary-button" id="done-button">
+        Zurück zum Kalender
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Gutschein-Bestätigung -->
+  <div class="confirm-modal" id="confirm-modal" aria-hidden="true">
+    <div class="confirm-card" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+
+      <button class="close-button" id="confirm-close" aria-label="Fenster schließen">×</button>
+
+      <div class="confirm-flourish">✦　♥　✦</div>
+
+      <p class="confirm-kicker">EIN KLEINER MOMENT</p>
+
+      <h2 id="confirm-title">Gutschein einlösen?</h2>
+
+      <p id="confirm-text">
+        Möchtest du diesen Gutschein wirklich einlösen?
+      </p>
+
+      <div class="confirm-actions">
+        <button class="cancel-button" id="cancel-redeem">Lieber nicht</button>
+        <button class="confirm-button" id="confirm-redeem">Ja, einlösen ♥</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Foto-Großansicht -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+
+    <button class="lightbox-close" id="lightbox-close" aria-label="Foto schließen">×</button>
+
+    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Vorheriges Foto">‹</button>
+
+    <img id="lightbox-image" src="" alt="">
+
+    <button class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Nächstes Foto">›</button>
+
+    <p class="lightbox-help">
+      Tippe außerhalb des Fotos oder drücke Esc zum Schließen
+    </p>
+
+  </div>
+
+</body>
+</html>
